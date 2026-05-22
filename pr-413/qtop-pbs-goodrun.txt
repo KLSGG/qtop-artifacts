@@ -1,0 +1,70 @@
+
+./qtop.py     ## Queueing System report tool. Press ? for help 
+v0.9.20260515 ## For feedback and updates, see: https://github.com/qtop/qtop
+Please try it with watch: /mnt/c/Users/ADMIN/Documents/codex 2/bounty-work/qtop/qtop.py -s <SOURCEDIR> -w [<every_nr_of_sec>]
+===> Job accounting summary <=== 2026-05-22 13:01:53
+Summary: Total:829 Up:819 Free:91 Nodes | 7629/7872 cores |   7590+3365 jobs (R + Q) 
+Queues : grid3000M: 4304 + 2264 | sl4m*: 0 | gridS: 2 + 2 | sl5me: 0 | sl5m: 0 + 1 | grid6000M: 0 + 3 | prod4*: 0 | sl4p*: 0 | grid2000M: 464 + 305 | sl5pe: 0 | grid4000M: 2407 + 613 | gridTest: 0 + 2 | grid700M: 102 + 14 | sl5p: 0 | grid1000M: 206 + 31 | grid500M: 100 + 21 | sl4pe*: 0 | express: 0 | gridWN: 5 + 109 | sl4me*: 0 | prod5: 0 | prod: 0 | * implies blocked
+
+===> Worker Nodes occupancy <=== (wnid_lines/core_map/Node state/queue name)
+lcg0621|____####|-|      |
+lcg0622|____####|-|      |
+lcg0623|E___####|-|g     |
+lcg0729|________|o|      |
+lcg0730|16611663|j|gggg  |
+lcg0731|51156131|j|ggg   |
+lcg0732|13333335|j|g     |
+lcg0733|11013456|j|gggg  |
+lcg0734|03141646|j|ggggg |
+lcg0735|51331367|j|ggg   |
+lcg0736|34135160|j|ggg   |
+lcg0737|04135361|j|ggg   |
+lcg0738|13036611|j|ggg   |
+lcg0739|01445304|j|ggg   |
+lcg0740|33413111|j|gg    |
+lcg0741|33351361|j|gg    |
+lcg0742|33365231|j|ggg   |
+lcg0743|31434340|j|ggg   |
+lcg0744|30631041|j|ggg   |
+lcg0745|13154833|j|gggg  |
+lcg0746|31311016|j|ggg   |
+lcg0747|64155011|j|ggg   |
+lcg0748|35031413|j|gg    |
+lcg0749|01013001|j|g     |
+lcg0750|71041313|j|ggg   |
+lcg0751|33351161|j|ggg   |
+lcg0752|63361116|j|gggg  |
+lcg0753|30416343|j|ggg   |
+lcg0754|33004331|j|ggg   |
+lcg0755|51003158|j|gg    |
+lcg0756|13031146|j|ggg   |
+lcg0757|33000600|j|ggg   |
+lcg0758|46036175|j|gggg  |
+lcg0759|47346151|j|gggg  |
+lcg0760|01116345|j|gggg  |
+lcg0761|34014403|j|ggg   |
+lcg0762|_1113573|-|gg    |
+lcg0763|________|o|      |
+lcg0764|________|o|      |
+lcg0765|33333333|j|g     |
+lcg0766|33333333|j|g     |
+lcg0767|________|-|      |
+lcg0768|________|-|      |
+lcg0769|10354004|j|ggg   |
+lcg0770|31333377|j|g     |
+lcg0771|03766370|j|gg    |
+lcg0772|07443343|j|gg    |
+lcg0773|63317073|j|gg    |
+lcg0774|46355433|j|ggg   |
+lcg0775|10003104|j|ggg   |
+lcg0776|01163331|j|ggg   |
+lcg0777|1033301_|-|gg    |
+lcg0778|46110403|j|gggg  |
+lcg0779|35703134|j|ggg   |
+lcg0780|10583016|j|gggg  |
+lcg0781|63132034|j|gggg  |
+lcg0782|13_40413|-|ggg   |
+lcg0783|36313113|j|gg    |
+lcg0784|11176607|j|ggg   |
+lcg0785|10717304|j|ggg   |
+lcg0786|________|-|      |
